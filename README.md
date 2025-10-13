@@ -1,20 +1,22 @@
-[ShutIt](http://shutit.tk)
+# sKale
+
+[sKale](http://sKale.tk)
 ==========================
 
 
-[![Join the chat at https://gitter.im/ianmiell/shutit](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/ianmiell/shutit?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
+[![Join the chat at https://gitter.im/ianmiell/sKale](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/ianmiell/sKale?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
 
 A versatile automation framework.
 
-ShutIt is an automation tool that models a user's actions on a terminal.
+sKale is an automation tool that models a user's actions on a terminal.
 
 It can automate any process that can be run by a human on the command line with little effort.
 
 It was originally written to manage complex Docker builds, but is a now general-purpose automation tool that supports bash, Docker, Vagrant, ssh and arbitrary build contexts.
 
-ShutIt can also be used as an educational tool, as it can produce videos of demos, capture reproducible steps required to set environments up, and even challenge you to get the right output (see [grep-scales](https://github.com/ianmiell/grep-scales)).
+sKale can also be used as an educational tool, as it can produce videos of demos, capture reproducible steps required to set environments up, and even challenge you to get the right output (see [grep-scales](https://github.com/ianmiell/grep-scales)).
 
-If you want to know more about Docker, see the [official site](https://www.docker.com/) or take a look at the book by the creators of ShutIt - [Docker in Practice](http://docker-in-practice.github.io/).
+If you want to know more about Docker, see the [official site](https://www.docker.com/) or take a look at the book by the creators of sKale - [Docker in Practice](http://docker-in-practice.github.io/).
 
 Really Quick Overview
 =====================
@@ -32,13 +34,13 @@ Some use cases:
 
 - You're programmer who wants highly configurable stateless containers development, testing, and production.
 
-- Want to [build everything from source](https://github.com/ianmiell/shutit-distro/blob/master/README.md) in a way that's comprehensible and auditable.
+- Want to [build everything from source](https://github.com/ianmiell/sKale-distro/blob/master/README.md) in a way that's comprehensible and auditable.
 
 
 What Does it Do (bash Builds)?
 ==============================
 
-ShutIt acts as a modular and easy to use wrapper around [pexpect](https://github.com/pexpect/pexpect).
+sKale acts as a modular and easy to use wrapper around [pexpect](https://github.com/pexpect/pexpect).
 
 Here is a simple example of a script that creates a file and a directory if they are not there already:
 
@@ -49,7 +51,7 @@ What Does it Do (Tutorials)?
 
 This builds on the docker features (see below), but allows you to interrupt the run at points of your choosing with 'challenges' for the user to overcome.
 
-Two types of 'challenge' exist in ShutIt:
+Two types of 'challenge' exist in sKale:
 
 - scales
 - free form
@@ -84,24 +86,24 @@ It deposits the user into a shell mid-build to interrogate the environment, afte
 Auto-Generate Modules
 =====================
 
-ShutIt provides a means for auto-generation of modules (either bare ones, or from existing Dockerfiles) with its skeleton command. See [here](http://ianmiell.github.io/shutit/) for an example.
+sKale provides a means for auto-generation of modules (either bare ones, or from existing Dockerfiles) with its skeleton command. See [here](http://ianmiell.github.io/sKale/) for an example.
 
-[Really Quick Start](http://ianmiell.github.io/shutit)
+[Really Quick Start](http://ianmiell.github.io/sKale)
 ====================
 
-[Full User Guide](http://github.com/ianmiell/shutit-docs/blob/master/USER_GUIDE.md)
+[Full User Guide](http://github.com/ianmiell/sKale-docs/blob/master/USER_GUIDE.md)
 ==============
 
-[API](http://github.com/ianmiell/shutit-docs/blob/master/API.md)
+[API](http://github.com/ianmiell/sKale-docs/blob/master/API.md)
 ======
 
-[Installation](http://github.com/ianmiell/shutit-docs/blob/master/INSTALL.md)
+[Installation](http://github.com/ianmiell/sKale-docs/blob/master/INSTALL.md)
 ==============
 
 Known Issues
 =============
 Since a core technology used in this application is pexpect - and a typical usage pattern is to expect the prompt to return.
-Unusual shell prompts and escape sequences have been known to cause problems. Use the shutit.setup_prompt() function to help manage this by setting up a more sane prompt.
+Unusual shell prompts and escape sequences have been known to cause problems. Use the sKale.setup_prompt() function to help manage this by setting up a more sane prompt.
 Use of COMMAND_PROMPT with echo -ne has been seen to cause problems with overwriting of shells and pexpect patterns.
 
 [![ScreenShot](https://raw.github.com/GabLeRoux/WebMole/master/ressources/WebMole_Youtube_Video.png)](https://www.youtube.com/watch?v=gsEtaX207a4)

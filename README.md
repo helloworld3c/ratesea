@@ -1,4 +1,4 @@
-# sKale
+# Servo
 
 [sKale](http://sKale.tk)
 ==========================
